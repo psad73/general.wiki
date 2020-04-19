@@ -1,4 +1,4 @@
-# How to use NPM with Yii 2
+source: https://github.com/tanakahisateru/yii2-app-basic-npm/blob/master/README.md
 
 This is an example how to use NPM with Yii 2.
 
